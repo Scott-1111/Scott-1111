@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="38" viewBox="0 0 416 38">
+  
+  <rect x="0.75" y="0.75" width="414.5" height="36.5" rx="18" fill="#121212" stroke="#2c2c2c" stroke-width="1.5" />
+
+  
+  <circle cx="22" cy="19" r="4.5" fill="#ffffff" opacity="0.6">
+    <animate attributeName="r" values="4.5;9.5;4.5" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.65;0;0.65" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <circle cx="22" cy="19" r="4.5" fill="#ffffff" />
+
+  
+  <text x="38" y="23.5" fill="#d4d4d4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, &#39;Liberation Mono&#39;, monospace" font-size="12.5" letter-spacing="0.2">Available for select commissions &amp; full-time roles</text>
+</svg>
