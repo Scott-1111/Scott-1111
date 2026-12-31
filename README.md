@@ -34,5 +34,21 @@
 </p>
 
 <p align="center">
+  <img src="./assets/section-why-work-with-me.svg" width="100%" alt="WHY WORK WITH ME?" />
+</p>
+
+<p align="left">
+  <sub>
+    I will <strong>never say no</strong> to your creative ideas. I know how exciting it is when a spark hits and you suddenly want to bring something new to life. Instead of shutting it down, I take the time to <strong>understand your vision</strong> so we can turn it into reality together.
+  </sub>
+</p>
+
+<p align="left">
+  <sub>
+    I'm <strong>meticulous about the details</strong>. I'm my own toughest critic, and I bring that same sharp eye to every project I touch, always spotting where things can be refined and improved. With <strong>over a decade of experience</strong> in design and hands-on work across both <strong>public and private sectors</strong>, in volunteer and professional settings alike, I can easily adapt to any team or environment.
+  </sub>
+</p>
+
+<p align="center">
   <a href="https://omarcamay.me/contact"><img src="./assets/footer.svg" width="100%" alt="THANK YOU — Let's connect!" /></a>
 </p>
