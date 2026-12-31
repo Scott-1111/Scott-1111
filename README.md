@@ -26,3 +26,13 @@
     I started out as an artist, graphic designer, writer, and web designer—and I still carry that creative lens into everything I build. Today, I'm focused on sharpening my technical foundation, staying up to date with emerging trends, and bridging art and engineering to build systems that make life easier, more efficient, and a little more meaningful.
   </sub>
 </p>
+
+<p align="center">
+  <a href="https://omarcamay.me/projects/all/"><img src="./assets/projects.svg" width="32%" alt="Projects — visit my recent projects" /></a>
+  <a href="https://omarcamay.me/photos/all/"><img src="./assets/photography.svg" width="32%" alt="Photography — view my photography skills" /></a>
+  <a href="https://omarcamay.me/blog/all/"><img src="./assets/blogs.svg" width="32%" alt="Blogs — learn and think" /></a>
+</p>
+
+<p align="center">
+  <a href="https://omarcamay.me/contact"><img src="./assets/footer.svg" width="100%" alt="THANK YOU — Let's connect!" /></a>
+</p>
