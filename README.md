@@ -7,4 +7,22 @@
   <a href="https://viber.me/639612012958"><img src="./assets/contact-phone.svg" width="23%" alt="Viber/WhatsApp" /></a>
   <a href="https://www.instagram.com/connoisseur1111/"><img src="./assets/contact-instagram.svg" width="18%" alt="Instagram" /></a>
   <a href="mailto:camayomar25@gmail.com"><img src="./assets/contact-email.svg" width="15%" alt="Email" /></a>
+  <br>
+  <img src="./assets/section-about.svg?v=2" width="100%" alt="ABOUT ME" />
+  <br>
+  <a href="https://omarcamay.me/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=E6E6E6&center=true&vCenter=true&width=700&height=45&lines=I'm+an+Electrical+Engineering+graduate;I+want+to+become+a+Data+and+AI+Engineer;I'm+a+data+analyst;I'm+a+full+stack+engineer;I'm+a+graphic+designer;I'm+a+graphic+artist;I'm+a+web+designer;I+love+dogs;I+hate+okra;I+love+photography;I+love+classic+music;I+love+classic+machinery;I'm+a+night+owl;I+seek+clean+minimalist+aesthetics;I+love+experimenting+with+tech" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="left">
+  <sub>
+    Hi, I'm <strong>Omar C. Camay</strong>, an Electrical Engineering graduate from the University of the Philippines Diliman pursuing a career in <strong>Data and AI Engineering</strong>. During my final year in college, I was exposed to various data analytics tools, experimented with building websites on my own, and completed internships with established tech and enterprise organizations that solidified my decision to take this path.
+  </sub>
+</p>
+
+<p align="left">
+  <sub>
+    I started out as an artist, graphic designer, writer, and web designer—and I still carry that creative lens into everything I build. Today, I'm focused on sharpening my technical foundation, staying up to date with emerging trends, and bridging art and engineering to build systems that make life easier, more efficient, and a little more meaningful.
+  </sub>
 </p>
