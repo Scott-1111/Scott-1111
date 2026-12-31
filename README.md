@@ -50,5 +50,14 @@
 </p>
 
 <p align="center">
+  <img src="./assets/card-principles.svg" width="49%" alt="Working Principles" />
+  <img src="./assets/card-response.svg" width="49%" alt="Response Cadence — Under 24 Hours" />
+</p>
+
+<p align="center">
+  <img src="./assets/tech-carousel.svg" width="100%" alt="Tech Stack Carousel" />
+</p>
+
+<p align="center">
   <a href="https://omarcamay.me/contact"><img src="./assets/footer.svg" width="100%" alt="THANK YOU — Let's connect!" /></a>
 </p>
